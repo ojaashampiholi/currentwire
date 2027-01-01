@@ -10,7 +10,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^5.16.15"
+    "astro": "7.5.8"
   },
   "devDependencies": {
     "typescript": "^5.9.2"
